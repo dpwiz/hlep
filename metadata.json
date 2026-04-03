@@ -1,0 +1,5 @@
+{
+  "name": "Haskell Lens Playground",
+  "description": "An interactive playground for Haskell's lens operators and functions.",
+  "requestFramePermissions": []
+}
